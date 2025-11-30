@@ -1,0 +1,133 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* h1{
+    margin-top: 150px;
+
+	color:rgb(77, 91, 154);
+    text-align: center;
+    font-style: normal;
+
+} */
+ /* English UK text*/
+.UK {
+    font-size: small;
+    text-align: center;
+    margin-top: 10px
+    ;
+}
+/*logo styling*/
+.logo_fb {
+    color: rgb(77, 91, 154);
+    font-family: Arial, sans-serif;
+    margin-top: 15%;
+    display: block;
+    padding: 0;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+/* .Logincontainer{
+    background-color:white;
+    border-radius: 1px;
+    box-shadow:0 0 9px rgba(0,0,0,1);
+    padding: 50px;
+
+} */
+.mail {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cbc8c8;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.psw {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cbc8c8;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.loginbtn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    background-color: #1465d0;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.loginbtn:hover {
+    background-color: #0f58b8;
+
+}
+
+.footer {
+    text-align: center;
+    margin-top: 10px;
+
+}
+
+.footer a {
+    text-decoration: none;
+    color: black;
+}
+
+.cna_btn {
+
+    width: 100%;
+    border-radius: 30px;
+    border-color: #1465d0;
+    background-color: white;
+    color: rgb(70, 74, 213);
+    padding: 9px;
+    margin-top: 30px;
+    border: 1px solid #1465d0;
+
+}
+
+.logo_meta {
+    margin-top: 20px;
+    display: block;
+    padding: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ahm {
+    text-align: center;
+    margin-top: 10px;
+    color: #564d4d;
+}
+@media screen and (max-width:600px) {
+    .logo_fb {
+        width: 50%;
+        margin-top: 10%;
+    }
+    .loginbtn {
+        padding: 14px;
+        font-size: 16px;
+    }
+    .cna_btn {
+        padding: 14px;
+        font-size: 16px;
+    }
+    .footer {
+        font-size: 14px;
+    }
+    .ahm {
+        font-size: 14px;
+    }
+    
+}
